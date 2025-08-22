@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Markov Text Lab</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <h1>Markov Text Lab</h1>
+    <p>Build a word-level Markov model and generate synthetic text.</p>
+
+    <label for="source">Training Text</label>
+    <textarea id="source" rows="8">The city wakes early when the trains begin to hum. People move through stations, coffee cups in hand, waiting for the signal to cross. A musician near the stairs plays the same tune each morning, and strangers briefly share the rhythm before they disappear into work.</textarea>
+
+    <div class="controls">
+      <label>Order
+        <input id="order" type="number" min="1" max="4" value="2" />
+      </label>
+      <label>Output words
+        <input id="length" type="number" min="20" max="300" value="90" />
+      </label>
+      <button id="build">build model</button>
+      <button id="generate">generate</button>
+      <button id="sample">new sample text</button>
+    </div>
+
+    <section class="card">
+      <h2>Model Stats</h2>
+      <p id="stats">Model not built.</p>
+    </section>
+
+    <section class="card">
+      <h2>Generated Text</h2>
+      <textarea id="output" rows="10" readonly></textarea>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
