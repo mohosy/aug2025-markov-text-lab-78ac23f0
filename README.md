@@ -12,3 +12,5 @@ Word-level Markov chain generator for experimenting with statistical text synthe
 ## Run
 
 Open `index.html` in a browser.
+
+Review burst seed PR (2026-02-27).
